@@ -31,6 +31,7 @@ Use cmd / the terminal to run EmoteMaker.py by entering `[Path to EmoteMaker]\em
 
 ### `-h` flag
 Running EmoteMaker with the `-h` flag displays all available flag and options
+
 Usage: `[Path to EmoteMaker]\emote_maker.py -h`
 
 ### `-e` flag
