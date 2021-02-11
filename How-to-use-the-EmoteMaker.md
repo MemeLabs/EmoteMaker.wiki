@@ -15,7 +15,7 @@
 * Create a folder named `inputFrames` in the same directory as `EmoteMaker.py`, or run `EmoteMaker.py` once
 
 # Basics about emotes for strims.gg
-There are resolution categories for Strims.gg emotes:
+There are 3 resolution categories for Strims.gg emotes:
 * 4x: Emotes with a max height of 128px
 * 2x: Emotes with a max height of 64px
 * 1x: Emotes with a max height of 32px
@@ -66,7 +66,7 @@ all generate the same set of framestrips and apngs with 0.5 seconds delay and 12
 
 ## Creating framestrips and apngs for animated emotes
 We assume that you have access to the individual frames for your animated emote. Programs like Gimp or Photoshop provide methods to export all of your layers into individual files, make sure to deactivate trimming when exporting your layers. All of your individual images should have the same width and height. Make sure that your emote fits the criteria for 4x Emotes - max height 128px, width and height divisible by 4.
-* Move your individual frames into the `inputFrames`
+* Move your individual frames into the `inputFrames` folder
 * Run the EmoteMaker with your desired settings using cmd / terminal
 * `output` will now contain 6 versions of your emote, 1 framestrip and 1 apng for each of the resolution categories. The apng can be identified through the `_ANIM_` in its name. The last number in the name of each file indicates its height i.e. `..._ANIM_64.png` means this is the apng for the 64px height version. If your apng is not animated when you open it, try opening it in a browser since many imageviewers don't support .apng.
 * You can test your animated emote by using the apng version with [this test site](https://poubelle.xyz/emotemaker/)
