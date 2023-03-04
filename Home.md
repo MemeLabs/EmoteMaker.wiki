@@ -70,4 +70,4 @@ We assume that you have access to the individual frames for your animated emote.
 * Move your individual frames into the `inputFrames` folder
 * Run the EmoteMaker with your desired settings using cmd / terminal
 * `output` will now contain 6 versions of your emote, 1 framestrip and 1 apng for each of the resolution categories. The apng can be identified through the `_ANIM_` in its name. The last number in the name of each file indicates its height i.e. `..._ANIM_64.png` means this is the apng for the 64px height version. If your apng is not animated when you open it, try opening it in a browser since many imageviewers don't support .apng.
-* You can test your animated emote by using the apng version with [this test site](https://poubelle.xyz/emotemaker/)
+* You can test your animated emote by using the apng version with [this test site](https://abeous.github.io/emotemaker/)
