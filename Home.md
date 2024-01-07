@@ -27,41 +27,41 @@ Using EmoteMaker allows you to automatically generate the 2x and 1x Version of y
 
 # How do I use this?
 ## Running the EmoteMaker
-Use cmd / the terminal to run EmoteMaker.py by entering `[Path to EmoteMaker]\emote_maker.py`. You can customize the EmoteMaker settings by adding flags and parameters when calling it from cmd / terminal.
+Use cmd / the terminal to run EmoteMaker.py by entering `[Path to EmoteMaker]\python emote_maker.py`. You can customize the EmoteMaker settings by adding flags and parameters when calling it from cmd / terminal.
 
 ### `-h` flag
 Running EmoteMaker with the `-h` flag displays all available flag and options
 
-Usage: `[Path to EmoteMaker]\emote_maker.py -h`
+Usage: `[Path to EmoteMaker]\python emote_maker.py -h`
 
 ### `-e` flag
 Running EmoteMaker with the `-e` flag displays examples for the available flags and parameter
 
-Usage: `[Path to EmoteMaker]\emote_maker.py -e`
+Usage: `[Path to EmoteMaker]\python emote_maker.py -e`
 
 ### `-r` flag
 Running EmoteMaker with the `-r` flag reverses the animation of your apng as well as the order of frames in the framestrip. Depending on your workflow and the program you used to export the individual frames for your animation, your individual images could be in reverse order. The -r flag allows you to fix this, without having to rename your individual files.
 
-Usage: `[Path to EmoteMaker]\emote_maker.py -r`
+Usage: `[Path to EmoteMaker]\python emote_maker.py -r`
 
 ### `-l [param]` flag
 Running EmoteMaker with the `-l` flag and an additional parameter sets the number of times your animation loops in the .apng version. The default setting is 0 which makes the apng loop forever, therefore `-l` only needs to be used then you want a limited amount of animation loops
 
-Usage: `[Path to EmoteMaker]\emote_maker.py -l 12` - the apng will loop 12 times
+Usage: `[Path to EmoteMaker]\python emote_maker.py -l 12` - the apng will loop 12 times
 
 ### `-d [param]` flag
 Running EmoteMaker with the `-d` flag and an additional parameter lets you control the animation speed of your apng by setting a delay in seconds. The animation speed of a apng is determined by the delay between each frame. Alternatively, you can think of it as the frame per second for your apng. A delay of 1s means you have 1 frame per second. EmoteMaker currently only supports having the same delay between all frames.
 
-Usage: `[Path to EmoteMaker]\emote_maker.py -d 0.5` - the apng will have a 0.5s delay between each frame, making the animation play at half a frame per second.
+Usage: `[Path to EmoteMaker]\python emote_maker.py -d 0.5` - the apng will have a 0.5s delay between each frame, making the animation play at half a frame per second.
 
 To find the right animation speed for your emote, we recommend first generating a .gif with a program like Photoshop or Gimp to find a suitable delay, then just copy the delay you set for the frames.
 
 ### Combining flags
 The order in which you use the flags does not matter, as long as a parameter is always placed right after the corresponding flag i.e
 
-* `[Path to EmoteMaker]\emote_maker.py -r -d 0.5 -l 12`
-* `[Path to EmoteMaker]\emote_maker.py -d 0.5 -l 12 -r`
-* `[Path to EmoteMaker]\emote_maker.py -d 0.5 -r -l 12`
+* `[Path to EmoteMaker]\python emote_maker.py -r -d 0.5 -l 12`
+* `[Path to EmoteMaker]\python emote_maker.py -d 0.5 -l 12 -r`
+* `[Path to EmoteMaker]\python emote_maker.py -d 0.5 -r -l 12`
 all generate the same set of framestrips and apngs with 0.5 seconds delay and 12 animationloops for the apngs and reversed order of frames for the apngs and framestrips.
 
 
